@@ -37,5 +37,5 @@ public class Paiement {
 
     @Column(nullable = false, length = 20)
 
-    private ModePaiment modePaiment;
+    private ModePaiement modePaiement;
 }

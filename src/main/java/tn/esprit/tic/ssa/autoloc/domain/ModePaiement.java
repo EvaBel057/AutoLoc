@@ -1,5 +1,5 @@
 package tn.esprit.tic.ssa.autoloc.domain;
 
-public enum ModePaiment {
+public enum ModePaiement {
     CARTE,ESPECES,VIREMENT
 }
