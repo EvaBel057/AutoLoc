@@ -38,4 +38,10 @@ public class Paiement {
     @Column(nullable = false, length = 20)
 
     private ModePaiement modePaiement;
+
+    @ManyToOne(
+            cascade = CascadeType.ALL,
+            fetch = FetchType.LAZY
+    )
+    Contrat contrat;
 }

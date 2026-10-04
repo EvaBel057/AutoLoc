@@ -11,6 +11,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.math.BigDecimal;
+import java.util.Set;
 
 @Entity
 
@@ -59,5 +60,21 @@ public class Vehicule {
     @Column(nullable = false, length = 20)
 
     private StatutVehicule statut;
+    @ManyToOne(
+            cascade = CascadeType.ALL,
+            fetch = FetchType.LAZY
+    )
+    Agence agence;
 
+    @ManyToMany(
+            cascade = CascadeType.ALL,
+            fetch = FetchType.LAZY,
+            mappedBy = "vehicules"
+    )
+    Set<Equipement> equipements;
+
+    @OneToMany(
+            mappedBy = "vehicule"
+    )
+    Set<Reservation> reservations;
 }

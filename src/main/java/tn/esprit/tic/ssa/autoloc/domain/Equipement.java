@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
+import java.util.Set;
 
 @Entity
 
@@ -23,4 +24,9 @@ public class Equipement {
     private Long idEquipement;
     @Column(nullable = false, length = 50)
     private String libelle;
+    @ManyToMany(
+            cascade = CascadeType.ALL,
+            fetch = FetchType.LAZY
+    )
+    Set<Vehicule> vehicules;
 }

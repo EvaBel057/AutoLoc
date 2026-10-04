@@ -28,4 +28,9 @@ public class Maintenance {
     private Date dateFin;
     @Column(nullable = false)
     private String description;
+    @ManyToOne(
+            cascade = CascadeType.ALL,
+            fetch = FetchType.LAZY
+    )
+    Vehicule vehicule;
 }
