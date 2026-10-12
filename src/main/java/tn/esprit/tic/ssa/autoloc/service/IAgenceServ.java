@@ -2,7 +2,6 @@
 package tn.esprit.tic.ssa.autoloc.service;
 
 import tn.esprit.tic.ssa.autoloc.domain.Agence;
-import tn.esprit.tic.ssa.autoloc.domain.Client;
 
 import java.util.List;
 

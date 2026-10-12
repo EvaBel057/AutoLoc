@@ -1,10 +1,13 @@
 package tn.esprit.tic.ssa.autoloc.service;
 
+import lombok.AllArgsConstructor;
+import org.springframework.stereotype.Service;
 import tn.esprit.tic.ssa.autoloc.domain.Client;
 import tn.esprit.tic.ssa.autoloc.repository.ClientRepo;
 
 import java.util.List;
-
+@AllArgsConstructor
+@Service
 public class ClientServ implements IClientServ {
     ClientRepo clientRepo;
     @Override
